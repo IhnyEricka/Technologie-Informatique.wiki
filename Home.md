@@ -27,8 +27,7 @@ Welcome to the Technologie-Informatique wiki!
 <div class="post">
 <h1 class="title">Bienvenu sur Ihny Blog </h1>
 <div class="entry">
-<p><img src="images/img06.jpg" alt="" class="left" height="125" width="140" />This
-is Lotus Flower, is a free template from <a href="http://freecsstemplates.org/">Free CSS Templates</a>
+<p><img src="images/img06.jpg" alt="" class="left" height="125" width="140" />Technologies informatiques <a href="http://freecsstemplates.org/">Free CSS Templates</a>
 released under a <a href="http://creativecommons.org/licenses/by/2.5/">Creative
 Commons Attribution 2.5 License</a>. Les technologies du futur <a href="http://www.pdphoto.org/">PDPhoto.org</a>. You're
 free to use this template for both commercial or personal use. I only
