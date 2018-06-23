@@ -26,8 +26,8 @@
 </div>
 <div id="logo-wrap">
 <div id="logo">
-<h1><a href="#">lotus flower </a></h1>
-<h2> Design by Free Css Templates</h2>
+<h1><a href="#">Techno Futur </a></h1>
+<h2> A la découvertes des nouvelles technologies</h2>
 </div>
 </div>
 <!-- end header -->
@@ -37,15 +37,13 @@
 <div class="post">
 <h1 class="title">Bienvenue sur Ihny Blog</h1>
 <div class="entry">
-<p><img src="images/img06.jpg" alt="" class="left" height="125" width="140" />De nouvelles technologies pour vous <a href="http://freecsstemplates.org/">Free CSS Templates</a>
+<p><img src="images/img06.jpg" alt="" class="left" height="125" width="140" />De nouvelles technologies pour vous <a href="http://freecsstemplates.org/"></a>
 released under a <a href="http://creativecommons.org/licenses/by/2.5/">Creative
-Commons Attribution 2.5 License</a>. The flower photo is fromt <a href="http://www.pdphoto.org/">PDPhoto.org</a>. <a href="http://freecsstemplates.org/">my
-site</a> in some way. Enjoy :)</p>
+Commons Attribution 2.5 License</a>. Techno Futur <a href="http://www.pdphoto.org/">PDPhoto.org</a>. <a href="http://freecsstemplates.org/">mon site</a> in some way. Enjoy :)</p>
 <p>&nbsp;</p>
 </div>
 <div class="meta">
-<p class="byline">Posted on July 21, 2007
-byFreeCssTemplates</p>
+<p class="byline">Juin 23, 2018 </p>
 <p class="links"><a href="#" class="more">Read
 full article</a> <b>|</b> <a href="#" class="comments">Comments (32)</a></p>
 </div>
