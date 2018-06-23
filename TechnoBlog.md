@@ -1,7 +1,8 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml"><head>
 <!-- Design by Free CSS Templates http://www.freecsstemplates.org Released for free under a Creative Commons Attribution 2.5 License Title : Lotus Flower Version : 1.0 Released : 20080501 Description: A two-column, fixed-width and lightweight template ideal for 1024x768 resolutions. Suitable for blogs and small websites. -->
-<meta http-equiv="content-type" content="text/html; charset=utf-8" /><title>l'informatique</title>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<!--<title>l'informatique</title>-->
 
 <meta name="keywords" content="" />
 <meta name="description" content="" />
@@ -55,6 +56,7 @@ full article</a> <b>|</b> <a href="#" class="comments">Comments (32)</a></p>
 Ce modèle numérique projeté sur la patiente est un concentré des informations collectées lors des examens d'imagerie : radiographie, scanner voire IRM. "Cela nous permet de disposer durant l'opération d'une foule d'informations : épaisseur exacte des tissus, emplacement précis des organes alentours invisibles, constructions 3D pertinentes ou des coupes 2D. L'outil permet en quelque sorte d'augmenter les sens du chirurgien et permettre d'être plus rapide et plus précis", explique le chirurgien. Autant de détails qui permettent une intervention plus soignée et une meilleure récupération du patient. Pour le Dr Gregory, cette première mondiale doit "montrer en quoi les lunettes HoloLens révolutionnent l'acte chirurgical pour le bénéfice des patients".
 En ce qui concerne la chirurgie orthopédique, la possibilité de faire apparaître le squelette à travers la peau est précieuse. Ou de voir tel petit vaisseau invisible, et qu'il ne faut pas sectionner. Mais tous les domaines de la chirurgie sont potentiellement concernés. Le Pr Stephan Haulon, chirurgien de l'aorte à l'hôpital Marie-Lannelongue (Hauts-de-Seine) espère lui pouvoir réaliser une intervention vasculaire (sur les vaisseaux sanguins) d'ici quelques mois. "La réalité augmentée nous place à l'aube d'une vraie révolution, car on va pouvoir intégrer un nombre d'informations qu'on ne pouvait pas intégrer jusqu'alors. </p>
 <p>
+Tout ce qu’il faut savoir sur le réseau du futur
 5G : qu’est-ce que c’est ?
 
 Alors que le déploiement de la 4G n’est pas terminé en France (notamment dans les zones rurales), on entend déjà parler partout du réseau 5G, du réseau de demain. Les promesses de ce nouveau standard sont impressionnantes. Les débits promis dépasseront les 10 Gbit/s et permettraient de repousser les limites de nos usages. Un test 5G réalisé en condition réelle a prouvé que le réseau sera 14 fois plus rapide que la 4G. A côté, même la fibre optique fait pâle figure.
