@@ -1,7 +1,7 @@
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml"><head>
 <!-- Design by Free CSS Templates http://www.freecsstemplates.org Released for free under a Creative Commons Attribution 2.5 License Title : Lotus Flower Version : 1.0 Released : 20080501 Description: A two-column, fixed-width and lightweight template ideal for 1024x768 resolutions. Suitable for blogs and small websites. -->
-<meta http-equiv="content-type" content="text/html; charset=utf-8" /><title>Lotus Flower by Free Css Templates</title>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" /><title>l'informatique</title>
 
 <meta name="keywords" content="" />
 <meta name="description" content="" />
@@ -13,13 +13,15 @@
 <!-- start header -->
 <div id="header">
 <div id="menu">
+<!-- start menu
 <ul>
 <li class="current_page_item"><a href="#">Homepage</a></li>
 <li><a href="#">Blogs</a></li>
 <li><a href="#">Photos</a></li>
 <li><a href="#">About</a></li>
 <li class="last"><a href="#">Contact</a></li>
-</ul>
+</ul> -->
+
 </div>
 </div>
 <div id="logo-wrap">
