@@ -30,21 +30,20 @@ Welcome to the Technologie-Informatique wiki!
 <p><img src="images/img06.jpg" alt="" class="left" height="125" width="140" />This
 is Lotus Flower, is a free template from <a href="http://freecsstemplates.org/">Free CSS Templates</a>
 released under a <a href="http://creativecommons.org/licenses/by/2.5/">Creative
-Commons Attribution 2.5 License</a>. The flower photo is fromt <a href="http://www.pdphoto.org/">PDPhoto.org</a>. You're
+Commons Attribution 2.5 License</a>. Les technologies du futur <a href="http://www.pdphoto.org/">PDPhoto.org</a>. You're
 free to use this template for both commercial or personal use. I only
 ask that you link back to <a href="http://freecsstemplates.org/">my
 site</a> in some way. Enjoy :)</p>
 <p>&nbsp;</p>
 </div>
 <div class="meta">
-<p class="byline">Posted on July 21, 2007
-byFreeCssTemplates</p>
+<p class="byline">Juin 23, 2018</p>
 <p class="links"><a href="#" class="more">Read
 full article</a> <b>|</b> <a href="#" class="comments">Comments (32)</a></p>
 </div>
 </div>
 <div class="post">
-<h2 class="title">Lorem Ipsum Dolor Volutpat</h2>
+<h2 class="title">Les nouvelles technbologies</h2>
 <div class="entry">
 <p>Le 5 décembre 2017, les lunettes de réalité augmentée Hololens de Microsoft ont été utilisées pour la première fois dans le cadre d'une chirurgie orthopédique. Une patiente octogénaire s'est fait poser une prothèse d'épaule par le Dr Thomas Gregory, à l'hôpital Avicenne de Bobigny en région parisienne. Les lunettes Hololens ont permis aux équipes médicales de superposer virtuellement un modèle numérique en 3D de la patiente. Le but ? "Voir ce que les yeux ne peuvent pas voir", explique Thomas Gregory.
 Ce modèle numérique projeté sur la patiente est un concentré des informations collectées lors des examens d'imagerie : radiographie, scanner voire IRM. "Cela nous permet de disposer durant l'opération d'une foule d'informations : épaisseur exacte des tissus, emplacement précis des organes alentours invisibles, constructions 3D pertinentes ou des coupes 2D. L'outil permet en quelque sorte d'augmenter les sens du chirurgien et permettre d'être plus rapide et plus précis", explique le chirurgien. Autant de détails qui permettent une intervention plus soignée et une meilleure récupération du patient. Pour le Dr Gregory, cette première mondiale doit "montrer en quoi les lunettes HoloLens révolutionnent l'acte chirurgical pour le bénéfice des patients".
@@ -76,13 +75,13 @@ full article</a> <b>|</b> <a href="#" class="comments">Comments (32)</a></p>
 </form>
 </li>
 <li>
-<h2>Lorem Ipsum</h2>
+<h2>Livres</h2>
 <ul>
 <li><a href="#">Fusce dui neque fringilla</a></li>
 </ul>
 </li>
 <li>
-<h2>Volutpat Dolore</h2>
+<h2>Autres sources</h2>
 <ul>
 <li><a href="#">Nec metus sed donec</a></li>
 </ul>
