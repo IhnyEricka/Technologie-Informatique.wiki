@@ -33,14 +33,11 @@
 <div id="page"><!-- start content -->
 <div id="content">
 <div class="post">
-<h1 class="title">Welcome to our website </h1>
+<h1 class="title">Bienvenue sur Ihny Blog</h1>
 <div class="entry">
-<p><img src="images/img06.jpg" alt="" class="left" height="125" width="140" />This
-is Lotus Flower, is a free template from <a href="http://freecsstemplates.org/">Free CSS Templates</a>
+<p><img src="images/img06.jpg" alt="" class="left" height="125" width="140" />De nouvelles technologies pour vous <a href="http://freecsstemplates.org/">Free CSS Templates</a>
 released under a <a href="http://creativecommons.org/licenses/by/2.5/">Creative
-Commons Attribution 2.5 License</a>. The flower photo is fromt <a href="http://www.pdphoto.org/">PDPhoto.org</a>. You're
-free to use this template for both commercial or personal use. I only
-ask that you link back to <a href="http://freecsstemplates.org/">my
+Commons Attribution 2.5 License</a>. The flower photo is fromt <a href="http://www.pdphoto.org/">PDPhoto.org</a>. <a href="http://freecsstemplates.org/">my
 site</a> in some way. Enjoy :)</p>
 <p>&nbsp;</p>
 </div>
@@ -52,7 +49,7 @@ full article</a> <b>|</b> <a href="#" class="comments">Comments (32)</a></p>
 </div>
 </div>
 <div class="post">
-<h2 class="title">Lorem Ipsum Dolor Volutpat</h2>
+<h2 class="title">LES TECHNOLOGIES DU FUTURS</h2>
 <div class="entry">
 <p>Le 5 décembre 2017, les lunettes de réalité augmentée Hololens de Microsoft ont été utilisées pour la première fois dans le cadre d'une chirurgie orthopédique. Une patiente octogénaire s'est fait poser une prothèse d'épaule par le Dr Thomas Gregory, à l'hôpital Avicenne de Bobigny en région parisienne. Les lunettes Hololens ont permis aux équipes médicales de superposer virtuellement un modèle numérique en 3D de la patiente. Le but ? "Voir ce que les yeux ne peuvent pas voir", explique Thomas Gregory.
 Ce modèle numérique projeté sur la patiente est un concentré des informations collectées lors des examens d'imagerie : radiographie, scanner voire IRM. "Cela nous permet de disposer durant l'opération d'une foule d'informations : épaisseur exacte des tissus, emplacement précis des organes alentours invisibles, constructions 3D pertinentes ou des coupes 2D. L'outil permet en quelque sorte d'augmenter les sens du chirurgien et permettre d'être plus rapide et plus précis", explique le chirurgien. Autant de détails qui permettent une intervention plus soignée et une meilleure récupération du patient. Pour le Dr Gregory, cette première mondiale doit "montrer en quoi les lunettes HoloLens révolutionnent l'acte chirurgical pour le bénéfice des patients".
