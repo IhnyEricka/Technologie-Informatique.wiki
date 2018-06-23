@@ -54,13 +54,9 @@ full article</a> <b>|</b> <a href="#" class="comments">Comments (32)</a></p>
 <div class="post">
 <h2 class="title">Lorem Ipsum Dolor Volutpat</h2>
 <div class="entry">
-<p>Curabitur tellus. Phasellus tellus turpis, iaculis in,
-faucibus lobortis, posuere in, lorem. Donec a ante. Donec neque purus,
-adipiscing id, eleifend a, cursus vel, odio. Vivamus varius justo sit
-amet leo. Morbi sed libero. Vestibulum blandit augue at mi. Praesent
-fermentum lectus eget diam. Nam cursus, orci sit amet porttitor
-iaculis, ipsum massa aliquet nulla, non elementum mi elit a mauris. In
-hac habitasse platea.</p>
+<p>Le 5 décembre 2017, les lunettes de réalité augmentée Hololens de Microsoft ont été utilisées pour la première fois dans le cadre d'une chirurgie orthopédique. Une patiente octogénaire s'est fait poser une prothèse d'épaule par le Dr Thomas Gregory, à l'hôpital Avicenne de Bobigny en région parisienne. Les lunettes Hololens ont permis aux équipes médicales de superposer virtuellement un modèle numérique en 3D de la patiente. Le but ? "Voir ce que les yeux ne peuvent pas voir", explique Thomas Gregory.
+Ce modèle numérique projeté sur la patiente est un concentré des informations collectées lors des examens d'imagerie : radiographie, scanner voire IRM. "Cela nous permet de disposer durant l'opération d'une foule d'informations : épaisseur exacte des tissus, emplacement précis des organes alentours invisibles, constructions 3D pertinentes ou des coupes 2D. L'outil permet en quelque sorte d'augmenter les sens du chirurgien et permettre d'être plus rapide et plus précis", explique le chirurgien. Autant de détails qui permettent une intervention plus soignée et une meilleure récupération du patient. Pour le Dr Gregory, cette première mondiale doit "montrer en quoi les lunettes HoloLens révolutionnent l'acte chirurgical pour le bénéfice des patients".
+En ce qui concerne la chirurgie orthopédique, la possibilité de faire apparaître le squelette à travers la peau est précieuse. Ou de voir tel petit vaisseau invisible, et qu'il ne faut pas sectionner. Mais tous les domaines de la chirurgie sont potentiellement concernés. Le Pr Stephan Haulon, chirurgien de l'aorte à l'hôpital Marie-Lannelongue (Hauts-de-Seine) espère lui pouvoir réaliser une intervention vasculaire (sur les vaisseaux sanguins) d'ici quelques mois. "La réalité augmentée nous place à l'aube d'une vraie révolution, car on va pouvoir intégrer un nombre d'informations qu'on ne pouvait pas intégrer jusqu'alors. </p>
 <p>Vestibulum blandit augue at mi. Praesent fermentum lectus eget
 diam. Nam cursus, orci sit amet porttitor iaculis, ipsum massa aliquet
 nulla, non elementum mi elit a mauris. In hac habitasse platea.</p>
